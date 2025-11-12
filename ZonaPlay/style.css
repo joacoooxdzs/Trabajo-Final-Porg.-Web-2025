@@ -1,0 +1,73 @@
+body {
+    background-image: url(../840_560.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 90vh;
+    margin: 0;
+    padding: 10px;
+}
+
+.titulo {
+    font-family: "Press Start 2P", system-ui;
+    font-size: 20px;
+    text-align: center;
+    border: 1px solid black;
+    background-image: url(../zonaplayFondo.jpg);
+    background-position: center;
+    margin: 0;
+    color: rgb(136, 47, 131);
+    text-decoration: underline;
+}
+
+.titulo2 {
+    font-family: "Press Start 2P", system-ui;
+    font-size: 20px;
+    text-align: center;
+    color: rgb(122, 42, 118);
+    text-decoration: underline;
+}
+
+.boton1 {
+  text-align: center; 
+}
+
+.botonborde {
+  font-family: "Press Start 2P", system-ui;
+  font-size: 20px;
+  border: 5px solid rgb(122, 42, 118);
+  display: inline-block;
+  padding: 8px 16px;
+  background-image: url(../miami.jpg);
+  color: rgb(156, 27, 150);
+  text-decoration: none;
+  transition: all 0.5s ease;
+  cursor: pointer;
+}
+
+.botonborde:hover {
+  color: rgb(155, 155, 13);
+  transform: scale(1.2);
+}
+
+.boton2 {
+  text-align: center; 
+}
+
+.botonborde2 {
+  font-family: "Press Start 2P", system-ui;
+  font-size: 20px;
+  border: 5px solid rgb(122, 42, 118);
+  display: inline-block;
+  padding: 8px 16px;
+  background-image: url(../miami.jpg);
+  color: rgb(156, 27, 150);
+  text-decoration: none;
+  transition: all 0.5s ease;
+  cursor: pointer;
+}
+
+.botonborde2:hover {
+  color: rgb(155, 155, 13);
+  transform: scale(1.2);
+}

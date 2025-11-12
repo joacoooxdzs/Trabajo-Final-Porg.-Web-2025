@@ -1,0 +1,49 @@
+body {
+    background-image: url(../840_560.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 90vh;
+    margin: 0;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+    font-family: "Press Start 2P", system-ui;
+}
+
+.container {
+  text-align: center;
+  background: url(../miami.jpg);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #000;
+}
+
+input {
+  padding: 10px;
+  font-size: 16px;
+  width: 100px;
+  text-align: center;
+  border: none;
+  border-radius: 5px;
+  margin: 10px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #45a049;
+}
+
+#message {
+  margin-top: 20px;
+  font-size: 18px;
+}

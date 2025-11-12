@@ -1,0 +1,39 @@
+body {
+    background-image: url(../840_560.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 90vh;
+    margin: 0;
+    padding: 10px;
+    text-align: center;
+    font-family: "Press Start 2P", system-ui;
+}
+
+h1 {
+    color: white;
+}
+
+#palabraOculta {
+    font-size: 24px;
+    letter-spacing: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    font-size: 18px;
+    padding: 5px;
+    width: 40px;
+    text-align: center;
+}
+
+button {
+    font-size: 16px;
+    padding: 5px 10px;
+    margin-left: 10px;
+}
+
+#mensaje {
+    margin-top: 20px;
+    font-weight: bold;
+}
